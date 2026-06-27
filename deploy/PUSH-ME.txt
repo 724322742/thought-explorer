@@ -1,0 +1,10 @@
+SSH 公钥（复制整行，添加到 GitHub）：
+
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJvWR+QICUVdrPYOp2j6xf3tLstz2gThWkEC/wzhxzEx 724322742@github
+
+添加地址：https://github.com/settings/ssh/new
+- Title 填：MacBook
+- Key 粘贴上面整行
+- 点 Add SSH key
+
+添加完成后，在 Cursor 里回复「已添加」，我会帮你 push。
