@@ -19,6 +19,7 @@
 
 # production
 /build
+/.gitee-pages
 
 # misc
 .DS_Store

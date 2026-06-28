@@ -5,8 +5,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:gitee": "DEPLOY_TARGET=gitee next build",
+    "build:static": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "deploy:gitee": "npm run build:gitee && node scripts/prepare-gitee-pages.mjs"
   },
   "dependencies": {
     "@xyflow/react": "^12.11.1",
